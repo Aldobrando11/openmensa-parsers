@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<openmensa version="2.1" xmlns="http://openmensa.org/open-mensa-v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://openmensa.org/open-mensa-v2 http://openmensa.org/open-mensa-v2.xsd">
+  <version>2.0</version>
+  <canteen>
+    <day date="2026-12-07">
+      <category name="Vegan">
+        <meal>
+          <name>Soja-Teriyaki mit Brokkoli , dazu Reis</name>
+          <note>Allergene: Soja, Sesam</note>
+          <note>Vegetarische Speisen (V), Vegane Speisen (V*), enthält Alkohol (A), Knoblauch (K)</note>
+          <note>Zusatzstoffe: Farbstoff, Konservierungsstoff</note>
+          <price role="employee">4.40</price>
+          <price role="other">5.80</price>
+          <price role="student">2.00</price>
+        </meal>
+      </category>
+      <category name="Fleisch">
+        <meal>
+          <name>Hähnchenbrustfilet im Knuspermantel, Nudeln und Tomatensoße</name>
+          <note>Geflügel (G)</note>
+          <note>ohne deklarationspflichtige Zusatzstoffe</note>
+          <price role="employee">6.20</price>
+          <price role="other">7.60</price>
+          <price role="student">4.20</price>
+        </meal>
+      </category>
+    </day>
+    <day date="2026-12-08">
+      <category name="Vegetarisch">
+        <meal>
+          <name>Spätzle mit Käsesoße , Salat</name>
+          <note>Allergene: Hühnerei, Milch- und Milchzucker</note>
+          <note>Vegetarische Speisen (V)</note>
+          <note>ohne deklarationspflichtige Zusatzstoffe</note>
+          <price role="employee">4.40</price>
+          <price role="other">5.80</price>
+          <price role="student">2.00</price>
+        </meal>
+      </category>
+      <category name="Fleisch">
+        <meal>
+          <name>Schweineschnitzel , Gemüse und Kartoffeln</name>
+          <note>Allergene: Hühnerei, Soja, Milch- und Milchzucker, Sellerie, Senf</note>
+          <note>Schweinefleisch (S), Knoblauch (K)</note>
+          <note>ohne deklarationspflichtige Zusatzstoffe</note>
+          <price role="employee">5.40</price>
+          <price role="other">6.80</price>
+          <price role="student">3.20</price>
+        </meal>
+      </category>
+    </day>
+    <day date="2026-12-09">
+      <category name="Vegan">
+        <meal>
+          <name>Pasta mit Spinat und Sonnenblumenkernen</name>
+          <note>Vegetarische Speisen (V), Vegane Speisen (V*), Knoblauch (K)</note>
+          <note>ohne deklarationspflichtige Zusatzstoffe</note>
+          <price role="employee">4.40</price>
+          <price role="other">5.80</price>
+          <price role="student">2.00</price>
+        </meal>
+      </category>
+      <category name="Fleisch">
+        <meal>
+          <name>Hähnchengeschnetzeltes Sweet Chili , Reis</name>
+          <note>Geflügel (G), Knoblauch (K)</note>
+          <note>ohne deklarationspflichtige Zusatzstoffe</note>
+          <price role="employee">5.90</price>
+          <price role="other">7.30</price>
+          <price role="student">3.70</price>
+        </meal>
+      </category>
+    </day>
+    <day date="2026-12-10">
+      <category name="Vegan">
+        <meal>
+          <name>Wok-Gemüsereis mit Mungobohnen-Sprossen und gerösteten Sonnenblumenkernen</name>
+          <note>Allergene: Soja, Sesam</note>
+          <note>Vegetarische Speisen (V), Vegane Speisen (V*), enthält Alkohol (A), Knoblauch (K)</note>
+          <note>Zusatzstoffe: Farbstoff, Konservierungsstoff</note>
+          <price role="employee">4.40</price>
+          <price role="other">5.80</price>
+          <price role="student">2.00</price>
+        </meal>
+      </category>
+      <category name="Fisch">
+        <meal>
+          <name>Schlemmerfilet &quot; Bordelaise&quot; mit Europagemüse in Kräutersoße und Reis</name>
+          <note>Allergene: Fisch, Milch- und Milchzucker</note>
+          <note>Fisch (F)</note>
+          <note>ohne deklarationspflichtige Zusatzstoffe</note>
+          <price role="employee">6.20</price>
+          <price role="other">7.60</price>
+          <price role="student">4.20</price>
+        </meal>
+      </category>
+    </day>
+    <day date="2026-12-11">
+      <category name="Vegetarisch">
+        <meal>
+          <name>Waldpilze in Rahmsoße mit Semmelknödelscheiben</name>
+          <note>Allergene: Hühnerei, Milch- und Milchzucker</note>
+          <note>Vegetarische Speisen (V)</note>
+          <note>ohne deklarationspflichtige Zusatzstoffe</note>
+          <price role="employee">4.40</price>
+          <price role="other">5.80</price>
+          <price role="student">2.00</price>
+        </meal>
+      </category>
+    </day>
+  </canteen>
+</openmensa>
+
