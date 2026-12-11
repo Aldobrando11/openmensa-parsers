@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<openmensa version="2.1" xmlns="http://openmensa.org/open-mensa-v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://openmensa.org/open-mensa-v2 http://openmensa.org/open-mensa-v2.xsd">
+  <version>2.0</version>
+  <canteen>
+    <day date="2026-12-11">
+      <category name="Vegetarisch">
+        <meal>
+          <name>Waldpilze in Rahmsoße mit Semmelknödelscheiben</name>
+          <note>Allergene: Hühnerei, Milch- und Milchzucker</note>
+          <note>Vegetarische Speisen (V)</note>
+          <note>ohne deklarationspflichtige Zusatzstoffe</note>
+          <price role="employee">4.40</price>
+          <price role="other">5.80</price>
+          <price role="student">2.00</price>
+        </meal>
+      </category>
+      <category name="Fisch">
+        <meal>
+          <name>Schlemmerfilet &quot; Bordelaise&quot; mit Europagemüse in Kräutersoße und Reis</name>
+          <note>Allergene: Fisch, Milch- und Milchzucker</note>
+          <note>Fisch (F)</note>
+          <note>ohne deklarationspflichtige Zusatzstoffe</note>
+          <price role="employee">6.20</price>
+          <price role="other">7.60</price>
+          <price role="student">4.20</price>
+        </meal>
+      </category>
+    </day>
+  </canteen>
+</openmensa>
+

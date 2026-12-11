@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<openmensa version="2.1" xmlns="http://openmensa.org/open-mensa-v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://openmensa.org/open-mensa-v2 http://openmensa.org/open-mensa-v2.xsd">
+  <version>2.0</version>
+  <canteen>
+    <day date="2026-12-11">
+      <category name="Vegetarisch">
+        <meal>
+          <name>Waldpilze in Rahmsoße mit Semmelknödelscheiben</name>
+          <note>Allergene: Hühnerei, Milch- und Milchzucker</note>
+          <note>Vegetarische Speisen (V)</note>
+          <note>ohne deklarationspflichtige Zusatzstoffe</note>
+          <price role="employee">4.40</price>
+          <price role="other">5.80</price>
+          <price role="student">2.00</price>
+        </meal>
+      </category>
+      <category name="Fisch">
+        <meal>
+          <name>Schlemmerfilet &quot; Bordelaise&quot; mit Europagemüse in Kräutersoße und Reis</name>
+          <note>Allergene: Fisch, Milch- und Milchzucker</note>
+          <note>Fisch (F)</note>
+          <note>ohne deklarationspflichtige Zusatzstoffe</note>
+          <price role="employee">6.20</price>
+          <price role="other">7.60</price>
+          <price role="student">4.20</price>
+        </meal>
+      </category>
+    </day>
+    <day date="2026-12-14">
+      <category name="Vegan">
+        <meal>
+          <name>Rauchige Barbecue-Bohnenpfanne, Kartoffeln</name>
+          <note>Vegetarische Speisen (V), Vegane Speisen (V*), Knoblauch (K)</note>
+          <note>ohne deklarationspflichtige Zusatzstoffe</note>
+          <price role="employee">4.40</price>
+          <price role="other">5.80</price>
+          <price role="student">2.00</price>
+        </meal>
+      </category>
+      <category name="Vegetarisch">
+        <meal>
+          <name>Blumenkohl-Käse-Medaillon, Kräutersoße und Kartoffeln</name>
+          <note>Allergene: Hühnerei, Milch- und Milchzucker</note>
+          <note>Vegetarische Speisen (V)</note>
+          <note>ohne deklarationspflichtige Zusatzstoffe</note>
+          <price role="employee">5.40</price>
+          <price role="other">6.80</price>
+          <price role="student">3.20</price>
+        </meal>
+      </category>
+      <category name="Fleisch">
+        <meal>
+          <name>Schweinegulasch mit Rotkohl und Semmelknödelscheiben</name>
+          <note>Allergene: Hühnerei, Soja, Milch- und Milchzucker, Sellerie</note>
+          <note>Schweinefleisch (S), Knoblauch (K)</note>
+          <note>ohne deklarationspflichtige Zusatzstoffe</note>
+          <price role="employee">6.20</price>
+          <price role="other">7.60</price>
+          <price role="student">4.20</price>
+        </meal>
+      </category>
+    </day>
+    <day date="2026-12-15">
+      <category name="Vegan">
+        <meal>
+          <name>Scharfes Kürbisgemüse mit Linsen und Rucola, dazu Penne</name>
+          <note>Vegetarische Speisen (V), Vegane Speisen (V*)</note>
+          <note>ohne deklarationspflichtige Zusatzstoffe</note>
+          <price role="employee">4.40</price>
+          <price role="other">5.80</price>
+          <price role="student">2.00</price>
+        </meal>
+      </category>
+      <category name="Fleisch">
+        <meal>
+          <name>Hirschgulasch mit Rotkohl und Spätzle</name>
+          <note>Allergene: Hühnerei, Schwefeloxid/Sulfite</note>
+          <note>Wildfleisch (W), enthält Alkohol (A), Knoblauch (K)</note>
+          <note>Zusatzstoffe: Süßungsmittel(n)</note>
+          <price role="employee">6.70</price>
+          <price role="other">8.10</price>
+          <price role="student">4.70</price>
+        </meal>
+      </category>
+    </day>
+    <day date="2026-12-16">
+      <category name="Vegan">
+        <meal>
+          <name>Afrikanisches Stew, dazu ein Weizenbrötchen</name>
+          <note>Allergene: Erdnüsse, Soja</note>
+          <note>Vegetarische Speisen (V), Vegane Speisen (V*), Knoblauch (K), Koriander (Ko)</note>
+          <note>ohne deklarationspflichtige Zusatzstoffe</note>
+          <price role="employee">4.40</price>
+          <price role="other">5.80</price>
+          <price role="student">2.00</price>
+        </meal>
+      </category>
+      <category name="Fleisch">
+        <meal>
+          <name>Cordon Bleu mit Erbsen und Kartoffeln</name>
+          <note>Allergene: Milch- und Milchzucker</note>
+          <note>Geflügel (G), Knoblauch (K)</note>
+          <note>Zusatzstoffe: Konservierungsstoff, Antioxidationsmittel</note>
+          <price role="employee">7.20</price>
+          <price role="other">8.60</price>
+          <price role="student">5.20</price>
+        </meal>
+      </category>
+    </day>
+    <day date="2026-12-17">
+      <category name="Vegan">
+        <meal>
+          <name>Gemüse- Bulgur- Pfanne, dazu Erbsen-Püree</name>
+          <note>Vegetarische Speisen (V), Vegane Speisen (V*), Knoblauch (K)</note>
+          <note>ohne deklarationspflichtige Zusatzstoffe</note>
+          <price role="employee">4.40</price>
+          <price role="other">5.80</price>
+          <price role="student">2.00</price>
+        </meal>
+      </category>
+    </day>
+  </canteen>
+</openmensa>
+
